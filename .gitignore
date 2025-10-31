@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+.ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+media/
+staticfiles/
+# Si usas collectstatic a una carpeta dentro del repo, ignórala
+# /static/  <-- solo si lo necesitas, normalmente se versiona solo el src/static
+
+# Migrations si prefieres no subir archivos de migraciones
+# migrations/__pycache__/
+# **/migrations/*.pyc
+# Si quieres subir migrations deja estas líneas comentadas
+
+# Environment variables
+.env
+.env.*
+secrets.json
+
+# IDEs y editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS archivos
+.DS_Store
+Thumbs.db
+
+# Testing / coverage
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+
+# Type checkers and caches
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Logs and runtime files
+*.pid
+*.pid.lock
+celerybeat-schedule
+instance/
+
+
+# Secrets y claves
+*.pem
+*.key
+*.crt
+
+
